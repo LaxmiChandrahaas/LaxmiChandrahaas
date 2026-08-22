@@ -32,6 +32,5 @@
 ---
 
 
-x" width="65" height="65" alt="Linux" /> <br>Linux </td> </tr> </table>
 
 
