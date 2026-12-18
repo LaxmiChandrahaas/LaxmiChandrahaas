@@ -15,9 +15,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LaxmiChandrahaas&style=for-the-badge&color=6C63FF" alt="Profile Views" />
-</p>
 
 
 <p align="center">
